@@ -245,6 +245,13 @@ the whole pipeline — FST construction, the binary format, segmentation,
 features, offsets, user dictionaries, n-best results and concurrent use — so
 they run in under a second and need no download.
 
+## Buy me a coffee
+
+Porting this took a while. If it saved you some of yours, a coffee is very
+welcome — but the library is free either way, and nothing here is gated.
+
+[![Buy me a coffee](https://img.shields.io/badge/PayPal-Buy%20me%20a%20coffee-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/qrcodes/p2pqrc/7KVTHR9K7H2AU)
+
 ## License
 
 Apache License, Version 2.0, the same as upstream Kuromoji. See
