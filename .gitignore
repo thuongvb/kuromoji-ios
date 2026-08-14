@@ -1,0 +1,6 @@
+.build/
+.dictionary/
+build/
+.swiftpm/
+*.xcframework
+DerivedData/
